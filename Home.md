@@ -19,7 +19,17 @@ Pros:
 
 Build system: MSYS2 - useful software building platform for Windows. It provides environment with a command-line interface for build C++ code almost that simple like on Linux systems.
 
-CMake
+## MSYS2 
+`pacman -S --needed base-devel mingw-w64-x86_64-toolchain`
+
+Search example SDL2 library:
+`pacman -Ss SDL2`
+
+Search packages for `mingw-w64-x86_64`:
+`pacman -Ss  mingw-w64-x86_64-` 
+
+Install SDL2 for ``:
+`pacman -S mingw-w64-x86_64-SDL2`
 
 - [Tutorial: Configure CLion on Windows](https://www.jetbrains.com/help/clion/quick-tutorial-on-configuring-clion-on-windows.html#0)
 
